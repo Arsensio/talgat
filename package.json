@@ -1,0 +1,10 @@
+{
+  "name": "Talgat",
+  "version": "1.0.0",
+  "description": "Animated local photo gallery",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "private": true
+}

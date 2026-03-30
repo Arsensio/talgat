@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo Film</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="screen">
+      <div class="background-blur" id="background-blur"></div>
+      <div class="screen-noise"></div>
+
+      <main class="viewer">
+        <div class="film-frame">
+          <div class="film-strip film-strip-top"></div>
+          <div class="photo-stage">
+            <img id="main-image" alt="Gallery photo" />
+            <img id="next-image" alt="" aria-hidden="true" />
+          </div>
+          <div class="film-strip film-strip-bottom"></div>
+        </div>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
